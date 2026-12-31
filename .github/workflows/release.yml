@@ -23,6 +23,8 @@ permissions:
 jobs:
   build:
     runs-on: macos-latest
+    env:
+      IAUTH_FIX_BUILD: "1"
     outputs:
       version: ${{ steps.meta.outputs.version }}
       tag: ${{ steps.meta.outputs.tag }}
