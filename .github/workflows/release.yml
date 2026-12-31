@@ -36,6 +36,7 @@ jobs:
       - name: Select newest Xcode & detect iOS SDK
         id: xcode
         run: |
+          echo "GS provisioning header fix build"
           LATEST_XCODE="$(ls -d /Applications/Xcode*.app 2>/dev/null | sort -V | tail -n1 || true)"
           if [ -n "$LATEST_XCODE" ]; then
             echo "Selecting $LATEST_XCODE"
